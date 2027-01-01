@@ -7810,6 +7810,19 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "36d85487-d22f-4e18-8f3f-5adfa21d4eba": {
+   "awayMp": "497d5242-1c43-48cd-befc-a73f49ce2d4a",
+   "awayScore": 73,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "al26-2415",
+   "homeMp": "cdfadebf-1379-4353-8379-06a7e45a7ccc",
+   "homeScore": 88,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "36ecdc2e-4c0d-4755-a0a1-6cbcd67e5908": {
    "awayMp": "3a878489-f639-43fd-9d3b-0119187ef187",
    "awayScore": 32,
@@ -15690,6 +15703,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "684387fc-fc98-4127-84c4-5dd47f68309f": {
+   "awayMp": "2e600d06-eddc-4a2c-8da9-7865f1012bdb",
+   "awayScore": 64,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "al26-2413",
+   "homeMp": "1d66cbdf-2f09-4998-8444-04dd94573077",
+   "homeScore": 66,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "684c6419-38f5-4be9-a917-a87b88b6b642": {
    "awayMp": "5c53f8e3-d4c9-400a-a6df-7e87cab2e132",
    "awayScore": 62,
@@ -17343,6 +17369,19 @@
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
+   "winner": "home"
+  },
+  "71c1feb5-834e-497e-b690-e7877708a98a": {
+   "awayMp": "0f7f2469-caf4-4550-96af-b6275ed01e4b",
+   "awayScore": 44,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "al26-2416",
+   "homeMp": "8b5d5e10-15da-4ae3-9993-4681f093e686",
+   "homeScore": 52,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
    "winner": "home"
   },
   "71d68a74-fd70-41b4-bc65-fc4925977881": {
@@ -24195,6 +24234,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "9e359b66-e43d-4ed0-bafa-423e9eea7632": {
+   "awayMp": "79989f9b-adba-44ea-8c6f-6fcb3a27975d",
+   "awayScore": 63,
+   "date": "2026-12-30",
+   "forfeit": false,
+   "homeMp": "a898ee28-c28d-40e2-86e0-d66a8493ac60",
+   "homeScore": 73,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "9e40cbce-db42-4789-95c9-91381a249aa6": {
    "awayMp": "d32afd08-4219-451d-9c38-c22167914da6",
    "awayScore": 41,
@@ -25770,6 +25821,18 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "a97501ab-b1b1-46a1-bdef-185d74ae2440": {
+   "awayMp": "5540c2c7-430b-42c5-9dc6-499bfd665c68",
+   "awayScore": 62,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "homeMp": "8a00098c-35be-41f2-a7f5-14e42aa6d09c",
+   "homeScore": 68,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
   },
   "a977f07d-dcf4-4f09-9ace-dea301d5a7d1": {
    "awayMp": "c90d1bb3-a227-4abe-b65f-25cf3f0e1c53",
@@ -30103,16 +30166,19 @@
    "winner": "away"
   },
   "c35fd6e2-c531-47ec-9e01-67bc7852ec52": {
-   "awayMp": "e09e8d45-836e-4bd1-854b-692d457a0b81",
-   "awayScore": 52,
+   "awayMp": "6b381900-93bf-44cd-98ca-129ea7999bee",
+   "awayScore": 59,
    "date": "2026-12-31",
    "forfeit": false,
-   "homeMp": "6b381900-93bf-44cd-98ca-129ea7999bee",
-   "homeScore": 59,
-   "neutral": null,
+   "gameId": "al26-x594",
+   "gameType": "tournament",
+   "homeMp": "e09e8d45-836e-4bd1-854b-692d457a0b81",
+   "homeScore": 52,
+   "neutral": false,
    "source": "scores-page",
-   "state": "pending",
-   "winner": "home"
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
   },
   "c37bd9f3-3bb2-4052-b7ce-79c8d07e2a7a": {
    "awayMp": "cd4dce7a-898a-4de7-b33d-b5b9bd91ee34",
@@ -35003,6 +35069,18 @@
    "state": "applied",
    "verified": true,
    "winner": "home"
+  },
+  "e447835a-df27-480a-a73d-1e1622e5236d": {
+   "awayMp": "07c02d4f-bfa6-4ddd-b5f3-a7938d6d2a14",
+   "awayScore": 72,
+   "date": "2026-12-30",
+   "forfeit": false,
+   "homeMp": "42c1e7dd-94e5-4b26-b613-4a71e20f18f6",
+   "homeScore": 68,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
   },
   "e460b85e-225a-4449-89e2-47228bc40da8": {
    "awayMp": "8938631f-5f99-4360-9ddb-0f8d185d1480",
